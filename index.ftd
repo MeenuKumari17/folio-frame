@@ -1,0 +1,246 @@
+-- p.site-page: Folio Frame
+inset: $ds.spaces.inset-square.zero
+spacing: $ds.spaces.vertical-gap.zero
+
+-- hero.hero-with-background:  We Transform ideas into digital outcomes.
+bg-image: $assets.files.assets.hero.jpg
+min-height.fixed.vh: 90
+
+We are an award-winning strategic design company that provides 
+consultancy services and help you create outstanding digital products.
+
+-- ftd.column:
+align-content: center
+width: fill-container
+padding-top.px: 150
+padding-bottom.px: 80
+
+-- ds.heading-large: Creative and Academic Journey
+align: center
+
+-- ds.row:
+wrap: true
+spacing: $ds.spaces.horizontal-gap.extra-extra-large
+
+-- card.magnifine-card: Transform ideas.
+icon: $assets.files.assets.bio.png
+with-animation: true
+
+Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor
+incididunt ut labore et dolore magna aliqua.
+
+-- card.magnifine-card: Transform ideas.
+icon: $assets.files.assets.art.png
+with-animation: true
+
+Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor
+incididunt ut labore et dolore magna aliqua.
+
+-- card.magnifine-card: Transform ideas.
+icon: $assets.files.assets.peer.png
+with-animation: true
+
+Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor
+incididunt ut labore et dolore magna aliqua.
+
+-- end: ds.row
+
+-- end: ftd.column
+
+-- ftd.column:
+align-content: center
+width: fill-container
+padding-top.px: 60
+padding-bottom.px: 80
+spacing.fixed.px: 64
+
+-- ds.heading-large: Upcoming Events
+align: center
+
+-- ds.row:
+wrap: true
+spacing: $ds.spaces.horizontal-gap.extra-extra-large
+
+-- card.event-card: Transform ideas.
+date: 24 Dec 2025
+time: 5 pm
+location: somewhere
+image: $assets.files.assets.hero.jpg
+cta-link: /event-detail/
+
+Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor
+incididunt ut labore et dolore magna aliqua.
+
+-- card.event-card: Transform ideas.
+date: 24 Dec 2025
+time: 5 pm
+location: somewhere
+image: $assets.files.assets.hero.jpg
+cta-link: /event-detail/
+
+Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor
+incididunt ut labore et dolore magna aliqua.
+
+-- card.event-card: Transform ideas.
+date: 24 Dec 2025
+time: 5 pm
+location: somewhere
+image: $assets.files.assets.hero.jpg
+cta-link: /event-detail/
+
+Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor
+incididunt ut labore et dolore magna aliqua.
+
+-- end: ds.row
+
+-- end: ftd.column
+
+-- ftd.column:
+align-content: center
+width: fill-container
+padding-top.px: 60
+padding-bottom.px: 80
+spacing.fixed.px: 64
+
+-- ds.heading-large: Blogs
+align: center
+
+-- ds.row:
+wrap: true
+spacing: $ds.spaces.horizontal-gap.extra-extra-large
+
+-- card.blog-card: Transform ideas.
+author: Petrica
+cta-text: Read More
+cta-link: /blog-detail/
+image: $assets.files.assets.hero.jpg
+
+Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor
+incididunt ut labore et dolore magna aliqua.
+
+-- card.blog-card: Transform ideas.
+author: Petrica
+cta-text: Read More
+cta-link: /blog-detail/
+image: $assets.files.assets.hero.jpg
+
+Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor
+incididunt ut labore et dolore magna aliqua.
+
+-- card.blog-card: Transform ideas.
+author: Petrica
+cta-text: Read More
+cta-link: /blog-detail/
+image: $assets.files.assets.hero.jpg
+
+Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor
+incididunt ut labore et dolore magna aliqua.
+
+-- end: ds.row
+
+-- end: ftd.column
+
+-- ftd.column:
+align-content: center
+width: fill-container
+padding-top.px: 60
+padding-bottom.px: 80
+spacing.fixed.px: 64
+
+-- ds.heading-large: Video Gallery
+align: center
+
+-- ds.row:
+wrap: true
+spacing: $ds.spaces.horizontal-gap.extra-extra-large
+
+-- ftd.video: https://storage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4
+controls: true 
+muted: true
+autoplay: true
+width.fixed.px: 350
+height.fixed.px: 250
+fit: cover
+border-radius.px: 32
+
+-- ftd.video: https://storage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4
+controls: true 
+muted: true
+autoplay: true
+width.fixed.px: 350
+height.fixed.px: 250
+fit: cover
+border-radius.px: 32
+
+-- ftd.video: https://storage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4
+controls: true 
+muted: true
+autoplay: true
+width.fixed.px: 350
+height.fixed.px: 250
+fit: cover
+border-radius.px: 32
+
+-- end: ds.row
+
+-- end: ftd.column
+
+
+-- ftd.column:
+align-content: center
+width: fill-container
+padding-top.px: 60
+padding-bottom.px: 80
+spacing.fixed.px: 64
+
+-- ds.heading-large: Image Gallery
+align: center
+
+-- ds.row:
+wrap: true
+spacing: $ds.spaces.horizontal-gap.large
+
+-- ftd.image:
+src: $assets.files.assets.hero-bg.jpg
+width.fixed.px: 450
+width if { ftd.device == "mobile" }: fill-container
+border-radius.px: 30
+
+-- ftd.image:
+src: $assets.files.assets.hero-bg.jpg
+width.fixed.px: 450
+width if { ftd.device == "mobile" }: fill-container
+border-radius.px: 30
+
+-- ftd.image:
+src: $assets.files.assets.hero-bg.jpg
+width.fixed.px: 300
+width if { ftd.device == "mobile" }: fill-container
+height.fixed.px: 400
+border-radius.px: 30
+
+-- ftd.image:
+src: $assets.files.assets.hero-bg.jpg
+width.fixed.px: 300
+width if { ftd.device == "mobile" }: fill-container
+height.fixed.px: 400
+border-radius.px: 30
+
+-- ftd.image:
+src: $assets.files.assets.hero-bg.jpg
+width.fixed.px: 450
+width if { ftd.device == "mobile" }: fill-container
+border-radius.px: 30
+
+-- ftd.image:
+src: $assets.files.assets.hero-bg.jpg
+width.fixed.px: 450
+width if { ftd.device == "mobile" }: fill-container
+border-radius.px: 30
+
+-- end: ds.row
+
+-- end: ftd.column
+
+-- end: p.site-page
+

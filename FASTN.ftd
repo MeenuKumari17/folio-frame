@@ -1,0 +1,24 @@
+-- import: fastn
+
+-- fastn.package: folio-frame.fifthtry.site
+
+-- fastn.dependency: design-system.fifthtry.site
+provided-via: folio-frame.fifthtry.site/ds
+
+-- fastn.dependency: hero.fifthtry.site
+-- fastn.dependency: card.fifthtry.site
+-- fastn.dependency: navbar.fifthtry.site
+
+-- fastn.auto-import: hero.fifthtry.site as hero
+-- fastn.auto-import: card.fifthtry.site as card
+-- fastn.auto-import: folio-frame.fifthtry.site/components/page as p
+-- fastn.auto-import: folio-frame.fifthtry.site/assets
+-- fastn.auto-import: folio-frame.fifthtry.site/event-card as event
+-- fastn.auto-import: design-system.fifthtry.site as ds
+
+
+-- fastn.sitemap:
+
+# Home: /
+# Event: /event-detail/
+# Blog: /blog-detail/
